@@ -147,11 +147,7 @@ Uses Vitest for unit tests and Playwright for E2E testing.
 
 ---
 
-## 🌐 Deployment
-
-Open [Lovable](https://lovable.dev) → Share → Publish.
-
-**Published URL**: https://kindred-spark-learn.lovable.app
+**Published URL**: https://neuro-link-autism-aid.vercel.app/
 
 ---
 
