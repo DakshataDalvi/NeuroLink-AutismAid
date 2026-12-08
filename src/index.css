@@ -4,76 +4,141 @@
 
 @layer base {
   :root {
-    --background: 200 20% 98%;
-    --foreground: 220 35% 25%;
+    --background: 210 24% 95%;
+    --foreground: 224 35% 22%;
 
-    --card: 0 0% 100%;
-    --card-foreground: 220 25% 20%;
+    --card: 35 40% 97%;
+    --card-foreground: 224 30% 20%;
 
-    --popover: 0 0% 100%;
-    --popover-foreground: 220 25% 20%;
+    --popover: 35 40% 97%;
+    --popover-foreground: 224 30% 20%;
 
-    --primary: 216 70% 45%;
+    --primary: 232 58% 46%;
     --primary-foreground: 0 0% 100%;
 
-    --secondary: 44 98% 68%;
+    --secondary: 44 90% 72%;
     --secondary-foreground: 35 60% 20%;
 
-    --muted: 210 20% 94%;
-    --muted-foreground: 215 16% 47%;
+    --muted: 214 24% 90%;
+    --muted-foreground: 214 16% 42%;
 
-    --accent: 152 48% 58%;
+    --accent: 158 42% 52%;
     --accent-foreground: 0 0% 100%;
 
     --destructive: 0 72% 60%;
     --destructive-foreground: 0 0% 100%;
 
-    --border: 214 25% 90%;
-    --input: 214 25% 90%;
-    --ring: 217 72% 56%;
+    --border: 214 22% 84%;
+    --input: 214 22% 84%;
+    --ring: 231 60% 56%;
 
     --radius: 1.2rem;
 
     /* Custom tokens */
-    --kids-bg: 45 100% 96%;
-    --kids-primary: 25 95% 60%;
-    --kids-accent: 280 60% 65%;
+    --kids-bg: 44 68% 94%;
+    --kids-primary: 24 85% 58%;
+    --kids-accent: 286 54% 64%;
 
-    --teens-bg: 220 30% 96%;
-    --teens-primary: 250 60% 58%;
-    --teens-accent: 180 55% 48%;
+    --teens-bg: 220 26% 94%;
+    --teens-primary: 253 56% 56%;
+    --teens-accent: 184 54% 45%;
 
-    --parent-bg: 210 33% 97%;
-    --parent-primary: 217 72% 50%;
+    --parent-bg: 211 28% 95%;
+    --parent-primary: 218 68% 48%;
 
-    --mood-happy: 45 93% 55%;
+    --mood-happy: 44 88% 56%;
     --mood-sad: 217 50% 60%;
     --mood-angry: 0 72% 58%;
-    --mood-anxious: 280 45% 60%;
-    --mood-excited: 152 55% 50%;
+    --mood-anxious: 280 44% 60%;
+    --mood-excited: 152 50% 48%;
 
-    --shadow-soft: 0 4px 24px -4px hsl(220 25% 20% / 0.08);
-    --shadow-card: 0 2px 12px -2px hsl(220 25% 20% / 0.06);
+    --shadow-soft: 0 10px 30px -10px hsl(220 25% 20% / 0.13);
+    --shadow-card: 0 6px 20px -8px hsl(220 25% 20% / 0.10);
 
-    --sidebar-background: 0 0% 98%;
+    --sidebar-background: 35 38% 97%;
     --sidebar-foreground: 240 5.3% 26.1%;
     --sidebar-primary: 240 5.9% 10%;
     --sidebar-primary-foreground: 0 0% 98%;
-    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent: 216 26% 94%;
     --sidebar-accent-foreground: 240 5.9% 10%;
-    --sidebar-border: 220 13% 91%;
+    --sidebar-border: 220 13% 89%;
     --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 222 24% 12%;
+    --foreground: 210 20% 92%;
+
+    --card: 220 24% 17%;
+    --card-foreground: 210 20% 92%;
+
+    --popover: 220 24% 17%;
+    --popover-foreground: 210 20% 92%;
+
+    --primary: 228 78% 70%;
+    --primary-foreground: 222 24% 12%;
+
+    --secondary: 44 72% 62%;
+    --secondary-foreground: 222 24% 12%;
+
+    --muted: 220 20% 24%;
+    --muted-foreground: 214 14% 74%;
+
+    --accent: 158 40% 52%;
+    --accent-foreground: 0 0% 100%;
+
+    --border: 220 18% 24%;
+    --input: 220 18% 24%;
+    --ring: 228 78% 70%;
+
+    --kids-bg: 235 30% 18%;
+    --kids-primary: 24 82% 62%;
+    --kids-accent: 286 46% 64%;
+
+    --teens-bg: 224 28% 18%;
+    --teens-primary: 253 58% 70%;
+    --teens-accent: 184 48% 58%;
+
+    --parent-bg: 220 24% 15%;
+    --parent-primary: 218 78% 72%;
+
+    --mood-happy: 44 78% 62%;
+    --mood-sad: 214 46% 72%;
+    --mood-angry: 0 68% 62%;
+    --mood-anxious: 280 42% 66%;
+    --mood-excited: 152 42% 58%;
+
+    --shadow-soft: 0 10px 30px -10px hsl(220 25% 6% / 0.45);
+    --shadow-card: 0 6px 20px -8px hsl(220 25% 6% / 0.35);
+
+    --sidebar-background: 220 24% 15%;
+    --sidebar-foreground: 210 20% 92%;
+    --sidebar-primary: 210 20% 92%;
+    --sidebar-primary-foreground: 222 24% 12%;
+    --sidebar-accent: 220 20% 22%;
+    --sidebar-accent-foreground: 210 20% 92%;
+    --sidebar-border: 220 18% 24%;
+    --sidebar-ring: 228 78% 70%;
   }
 }
 
 @layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
   * {
     @apply border-border;
   }
 
   body {
     @apply bg-background text-foreground antialiased;
+    background-image: linear-gradient(135deg, hsl(var(--background)) 0%, hsl(var(--card)) 100%);
     font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+  }
+
+  :focus-visible {
+    @apply outline-none ring-2 ring-ring ring-offset-2 ring-offset-background;
   }
 }
 
